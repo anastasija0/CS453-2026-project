@@ -2,7 +2,6 @@
 docs/
 
 # Except directories and specific files
-!*/
 
 !.gitignore
 !*.md
